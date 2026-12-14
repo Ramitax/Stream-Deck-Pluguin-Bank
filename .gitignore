@@ -1,0 +1,34 @@
+# --- Build output (generated; `npm run build`) ---
+build/
+com.ramiro.santandercards.sdPlugin/bin/
+com.ramiro.santandercards.sdPlugin/ui/
+com.ramiro.santandercards.sdPlugin/logs/
+
+# --- Dependencies ---
+node_modules/
+
+# --- Runtime data ---
+# The plugin writes all of this under %LOCALAPPDATA%\santander-cards-sd, never inside the
+# repository; these patterns catch a copy pasted into the working tree by hand.
+data/
+cache*.json
+state.json
+credentials*.bin
+*.log
+*.log.*
+
+# --- Local credentials and scratch files ---
+.dev-credentials.json
+.dev-tmp/
+.env
+.env.*
+
+# --- Editor and OS files ---
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# --- Working spec ---
+# The ODD task log is the owner's private working document, not part of the portfolio.
+odd/

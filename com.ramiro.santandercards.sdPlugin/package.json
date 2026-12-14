@@ -1,0 +1,11 @@
+{
+  "name": "com.ramiro.santandercards",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Santander Cards — Stream Deck plugin runtime manifest",
+  "type": "module",
+  "main": "bin/plugin.js",
+  "dependencies": {
+    "@elgato/streamdeck": "^3.0.8"
+  }
+}

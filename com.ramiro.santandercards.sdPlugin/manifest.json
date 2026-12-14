@@ -1,0 +1,43 @@
+{
+    "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+    "SDKVersion": 2,
+    "Name": "Santander Cards",
+    "Version": "0.1.0.0",
+    "Author": "Ramiro",
+    "Description": "Fechas de cierre y vencimiento de tus tarjetas de crédito Santander.",
+    "Category": "Santander Cards",
+    "CategoryIcon": "imgs/plugin/category",
+    "Icon": "imgs/plugin/icon",
+    "CodePath": "bin/plugin.js",
+    "PropertyInspectorPath": "ui/inspector.html",
+    "OS": [
+        {
+            "Platform": "windows",
+            "MinimumVersion": "10"
+        }
+    ],
+    "Software": {
+        "MinimumVersion": "7.1"
+    },
+    "Nodejs": {
+        "Version": "20"
+    },
+    "Actions": [
+        {
+            "UUID": "com.ramiro.santandercards.key",
+            "Name": "Santander Cards",
+            "Tooltip": "Muestra la fecha de cierre y vencimiento de una tarjeta de crédito.",
+            "Icon": "imgs/plugin/icon",
+            "Controllers": [
+                "Keypad"
+            ],
+            "States": [
+                {
+                    "Image": "imgs/key-default",
+                    "TitleAlignment": "bottom"
+                }
+            ],
+            "SupportedInMultiActions": false
+        }
+    ]
+}

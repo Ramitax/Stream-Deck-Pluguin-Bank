@@ -1,0 +1,41 @@
+{
+  "name": "santander-cards-streamdeck",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Stream Deck plugin that shows a credit card's closing and due dates on a key, reading them from the bank's own site (Santander Argentina, MercadoPago)",
+  "keywords": [
+    "streamdeck",
+    "stream-deck",
+    "stream-deck-plugin",
+    "credit-card",
+    "santander",
+    "mercadopago",
+    "typescript"
+  ],
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/copy-ui.mjs",
+    "watch": "tsc -p tsconfig.json --watch",
+    "clean": "node -e \"require('node:fs').rmSync('com.ramiro.santandercards.sdPlugin/bin',{recursive:true,force:true})\"",
+    "icons": "node scripts/make-icons.mjs",
+    "check:mapping": "node scripts/check-mapping.mjs",
+    "check:guards": "node scripts/check-guards.mjs",
+    "install-plugin": "node scripts/install.mjs",
+    "check:manifest": "node scripts/check-manifest.mjs",
+    "check:login-script": "node scripts/check-login-script.mjs",
+    "check:collector": "node scripts/check-collector.mjs",
+    "check:providers": "node scripts/check-providers.mjs",
+    "check:mercadopago": "node scripts/check-mercadopago.mjs",
+    "check:inspector": "node scripts/check-inspector.mjs",
+    "check": "npm run check:manifest && npm run check:mapping && npm run check:guards && npm run check:login-script && npm run check:collector && npm run check:providers && npm run check:mercadopago && npm run check:inspector && npm run check:key-face",
+    "check:key-face": "node scripts/check-key-face.mjs"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "^3.0.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}

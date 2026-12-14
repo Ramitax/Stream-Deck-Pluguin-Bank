@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Santander Cards</title>
+    <link rel="stylesheet" href="inspector.css" />
+  </head>
+  <body>
+    <div class="panel">
+      <div class="row">
+        <label for="provider">Banco</label>
+        <select id="provider" disabled>
+          <option value="">Cargando…</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <label for="card">Tarjeta</label>
+        <select id="card" disabled>
+          <option value="">Cargando…</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <label>Color</label>
+        <div class="swatches" id="accent">
+          <button type="button" class="swatch" data-color="#ec0000" title="Rojo" aria-label="Rojo"></button>
+          <button type="button" class="swatch" data-color="#f2a900" title="Ámbar" aria-label="Ámbar"></button>
+          <button type="button" class="swatch" data-color="#2ecc71" title="Verde" aria-label="Verde"></button>
+          <button type="button" class="swatch" data-color="#00b8d4" title="Celeste" aria-label="Celeste"></button>
+          <button type="button" class="swatch" data-color="#2f6fed" title="Azul" aria-label="Azul"></button>
+          <button type="button" class="swatch" data-color="#8e44ad" title="Violeta" aria-label="Violeta"></button>
+          <button type="button" class="swatch" data-color="#7f8c8d" title="Gris" aria-label="Gris"></button>
+        </div>
+      </div>
+
+      <div class="row buttons">
+        <button id="refresh" class="primary" type="button">Actualizar</button>
+      </div>
+
+      <p id="status" class="status">Leyendo la caché…</p>
+
+      <hr />
+
+      <h2>Credenciales del banco</h2>
+      <p class="hint">
+        Cada banco guarda su propia credencial. El recolector de arranque usa la del banco que
+        elegís en <strong>Banco</strong> para ingresar una vez por día; el plugin nunca abre el navegador.
+      </p>
+
+      <div id="credentials-form">
+        <div class="row">
+          <label for="cred-provider">Credenciales de</label>
+          <select id="cred-provider" disabled>
+            <option value="">Cargando…</option>
+          </select>
+        </div>
+
+        <p id="creds-state" class="hint"></p>
+
+        <div class="row">
+          <label for="dni">DNI</label>
+          <input id="dni" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" />
+        </div>
+        <div class="row">
+          <label for="usuario">Usuario</label>
+          <input id="usuario" type="text" autocomplete="off" spellcheck="false" />
+        </div>
+        <div class="row">
+          <label for="clave">Clave</label>
+          <input id="clave" type="password" autocomplete="off" />
+        </div>
+
+        <div class="row buttons">
+          <button id="save" class="primary" type="button">Guardar</button>
+          <button id="clear" type="button">Borrar</button>
+        </div>
+      </div>
+
+      <p id="credentials-none" class="status" hidden>No requiere credenciales</p>
+
+      <p id="creds" class="status"></p>
+
+      <p class="note">
+        La clave se guarda cifrada con DPAPI (Windows, tu usuario) en
+        <code id="creds-path">%LOCALAPPDATA%\santander-cards-sd\credentials-&lt;banco&gt;.bin</code>. Nunca se envía a
+        ningún lado fuera de tu PC.
+      </p>
+    </div>
+
+    <script src="inspector.js"></script>
+  </body>
+</html>
