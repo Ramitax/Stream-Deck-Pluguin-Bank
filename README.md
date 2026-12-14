@@ -1,4 +1,4 @@
-# Santander Cards para Stream Deck
+# Info Cards para Stream Deck
 
 Una tecla de Stream Deck que muestra la fecha de cierre, la fecha de vencimiento y el monto actual
 de una tarjeta de crédito, leídos del propio sitio del banco. Funciona con Santander Argentina y
